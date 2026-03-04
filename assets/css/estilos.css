@@ -1,0 +1,112 @@
+/* Seletor Universal - Remove margens e preenchimentos padrão */
+* {
+    margin: 0; /* Remove margens padrão */
+    padding: 0; /* Remove preenchimentos padrão */ 
+    box-sizing: border-box; /* Inclui bordas e preenchimentos no cálculo do tamanho total dos elementos */
+    font-family: Arial, Helvetica, sans-serif; /* Define uma fonte padrão para todo o site */
+}
+
+/* Estilo da barra de navegação principal */
+.bng-navbar {
+    background-color: #343a40; /* Cor de fundo da barra de navegação */
+    padding: 10px 20px; /* Espaçamento interno da barra de navegação */
+    display: flex; /* Usa flexbox para organizar os itens da barra de navegação */
+    justify-content: space-between; /* Distribui os itens da barra de navegação com espaço entre eles */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    position: sticky; /* Torna a barra de navegação fixa no topo da página */
+    top: 0; /* Define a posição da barra de navegação no topo da página */
+}
+
+/* Estilo para os <div> internos da barra de navegação */
+.bng-navbar div {
+    display: flex; /* Coloca os elementos lado a lado */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+}
+
+/* Estilo do logótipo na barra de navegação */
+.bng-navbar img {
+    height: 50px; /* Define a altura do logótipo */
+    margin-right: 10px; /* Espaço entre o logótipo e o texto */
+}
+
+/* Estilo do texto com o nome do ginásio */
+.bng-navbar h3 {
+    color: #dddddd; /* Cor do texto do nome do ginásio */
+    font-size: 1.5em; /* Tamanho da fonte do nome do ginásio */
+}
+
+/* Estilo dos links centrais de navegação */
+.container-navegacao {
+    text-align: center; /* Centraliza o texto dos links de navegação */
+    padding: 20px; /* Espaçamento interno para os links de navegação */
+}
+
+.container-navegacao a {
+    color: #dddddd; /* Cor dos links de navegação */
+    text-decoration: none; /* Remove o sublinhado dos links */
+    margin: 0px 50px; /* Espaçamento horizontal entre os links */
+    font-size: 1.5em; /* Tamanho da fonte dos links de navegação */
+}
+
+.container-navegacao a:hover {
+    color: #ffffff; /* Cor dos links de navegação ao passar o mouse */
+}
+
+/* Estilos para o botão da Área de Cliente */
+.nav-cliente a {
+    color: #dddddd; /* Cor do texto do botão */
+    padding: 10px; /* Espaçamento interno do botão */
+    border-radius: 5px; /* Bordas arredondadas para o botão */
+    text-decoration: none; /* Remove o sublinhado do link */
+    font-size: 1.5em; /* Tamanho da fonte do texto do botão */
+    transition: background 0.3s; /* Transição suave para o efeito de hover */;
+}
+
+/* Efeito ao passar o mouse no botão da Área de Cliente */
+.nav-cliente a:hover {
+    background-color: #0056b3; /* Cor de fundo do botão ao passar o mouse */
+}
+
+/* Estilos para o Rodapé */
+.footer-container {
+    background-color: #343a40; /* Cor de fundo do rodapé */
+    color: #dddddd; /* Cor do texto do rodapé */
+    padding: 40px 20px; /* Espaçamento interno do rodapé */
+    position: fixed; /* Define a posição relativa para o rodapé */
+    bottom: 0; /* Posiciona o rodapé na parte inferior da página */
+    left: 0; /* Posiciona o rodapé no lado esquerdo da página */
+    width: 100%; /* Faz o rodapé ocupar toda a largura da página */
+    display: flex; /* Usa flexbox para organizar o conteúdo do rodapé */
+}
+
+.footer-section {
+    flex: 1; /* Faz cada seção do rodapé ocupar o mesmo espaço */
+    padding: 10px; /* Espaçamento horizontal entre as seções do rodapé */
+    min-width: 250px; /* Define uma largura mínima para cada seção do rodapé */
+    text-align: center; /* Centraliza o texto dentro de cada seção do rodapé */
+}
+
+.footer-section strong {
+    display: block; /* Ocupa toda a largura disponível */
+    margin-bottom: 10px; /* Espaçamento abaixo do texto */
+    font-size: 1.2em; /* Tamanho da fonte do texto */
+    color: #f8f9fa; /* Cor do texto clara para destacar */
+}
+
+.footer-section p {
+    font-size: 1rem; /* Tamanho padrão da fonte do texto */
+    color: #d6d6d6; /* Cor do texto do rodapé em cinza claro */
+}
+
+/* Texto Genérico */
+.container-texto-generico {
+    padding: 100px 40px; /* Espaçamento interno para o conteúdo genérico */
+    text-align: center; /* Centraliza o texto do conteúdo genérico */
+    display: flex; /* Usa flexbox para organizar o conteúdo genérico */
+    justify-content: center; /* Centraliza o conteúdo genérico horizontalmente */
+    flex-wrap: wrap; /* Permite que o conteúdo genérico quebre em várias linhas se necessário */
+    gap: 20px; /* Espaçamento entre os itens do conteúdo genérico */
+    min-height: 100vh; /* Garante que o conteúdo genérico ocupe pelo menos a altura total da tela */    
+}
+
+    
